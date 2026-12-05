@@ -10,10 +10,10 @@ params ["_this"];
 		"RB205_binocular","RB205_binocular_arf",
 		"RB205_B_autoTurret","RB205_B_heavyRepeater","RB205_B_prowler","RB205_B_squadShield","RB205_B_mortar",
 
+		"ls_equipment_repairKit","ls_equipment_squadShield_packed",
 		"WBK_HeadLampItem_Narrow","WBK_HandFlashlight",
-		"jen_jetpacks_example_refuelItemMedium",
 		"tfd_pager1","tfd_ls1",
-		"RB205_ballisticShield_item",
+		"knd_vehicles_drones_reconDrone_throwable",
 
 		"ItemMap",
 		"ItemGPS","B_UavTerminal",
@@ -29,7 +29,7 @@ params ["_this"];
 		"JLTS_repairkit_weapon_mini","JLTS_repairkit_weapon","JLTS_riot_shield_item","JLTS_MSE6_manual","JLTS_MSE6_toolkit","JLTS_droidCaller","JLTS_scanner_police",
 		"JLTS_ids_gar_army","JLTS_ids_gar_medical","JLTS_ids_gar_navy","JLTS_ids_police","JLTS_ids_license_weapon_primary","JLTS_ids_license_weapon_secondary","JLTS_ids_license_driver_large","JLTS_ids_license_driver_medium","JLTS_ids_license_driver_small",
 
-		"RB205_prowler_item","ls_equipment_squadShield_packed",
+		"RB205_ballisticShield_item","RB205_prowler_item",
 
 		"MineDetector","ToolKit","Laserbatteries"
 	]
