@@ -25,9 +25,11 @@ switch (_idtype) do {
 			case (_groupId regexMatch "^0-0($| [A-E]$)") : {_squad = "Pathfinder";};
 			case (_groupId regexMatch "^1-0($| [A-E]$)") : {_squad = "Tamer";};
 			case (_groupId regexMatch "^1-1($|-[A-E]$)") : {_squad = "Zillo";};
-			case (_groupId regexMatch "^1-2($|-[A-E]$)") : {_squad = "Chimaera";};
+			case (_groupId regexMatch "^1-2($|-[A-E]$)") : {_squad = "Wampa";};
 			case (_groupId regexMatch "^1-3($|-[A-E]$)") : {_squad = "Rancor";};
-			case (_groupId regexMatch "^1-4($|-[A-E]$)") : {_squad = "Wampa";};
+			case (_groupId regexMatch "^2-0($|-[A-E]$)") : {_squad = "Warden";};
+			case (_groupId regexMatch "^2-1($|-[A-E]$)") : {_squad = "Chimaera";};
+			case (_groupId regexMatch "^2-0($|-[A-E]$)") : {_squad = "Verminoth";};
 			default {_squad = _groupId;};
 		};
 		_battalion = "205th";
