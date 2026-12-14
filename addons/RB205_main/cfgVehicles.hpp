@@ -1055,7 +1055,7 @@ class RB205_B_ab_heavy: RB205_B_ab_base
 	ACCESS_TRUE
 	displayname = "[205] Clone Airborne Trooper Jetpack <Heavy>";
 	picture = "\RB205_main\data\ui\backpacks\icon_B_ab_heavy.paa";
-	maximumload = INV_BACK;
+	maximumload = __EVAL(INV_BACK - INV_BACK_JETPACK_REDUCTION);
 	hiddenSelectionsTextures[] =
 	{
 		"RB205_main\data\airborne\B_ab_jetpack_co.paa"
@@ -1066,7 +1066,7 @@ class RB205_B_ab_medic: RB205_B_ab_base
 	ACCESS_TRUE
 	displayname = "[205] Clone Airborne Trooper Jetpack <Medic>";
 	picture = "\RB205_main\data\ui\backpacks\icon_B_ab_medic.paa";
-	maximumload = INV_BACK_MEDIC;
+	maximumload = __EVAL(INV_BACK_MEDIC - INV_BACK_JETPACK_REDUCTION);
 	hiddenSelectionsTextures[] =
 	{
 		"RB205_main\data\airborne\B_ab_jetpack_medic_co.paa"
@@ -1077,7 +1077,7 @@ class RB205_B_ab_rocket: RB205_B_ab_base
 	ACCESS_TRUE
 	displayname = "[205] Clone Airborne Trooper Jetpack <AT/AA>";
 	picture = "\RB205_main\data\ui\backpacks\icon_B_ab_rocket.paa";
-	maximumload = INV_BACK_ROCKET;
+	maximumload = __EVAL(INV_BACK_ROCKET - INV_BACK_JETPACK_REDUCTION);
 	hiddenSelectionsTextures[] =
 	{
 		"RB205_main\data\airborne\B_ab_jetpack_co.paa"
@@ -1088,7 +1088,7 @@ class RB205_B_ab_eod: RB205_B_ab_base
 	ACCESS_TRUE
 	displayname = "[205] Clone Airborne Trooper Jetpack <EOD>";
 	picture = "\RB205_main\data\ui\backpacks\icon_B_ab_eod.paa";
-	maximumload = INV_BACK_EOD;
+	maximumload = __EVAL(INV_BACK_EOD - INV_BACK_JETPACK_REDUCTION);
 	hiddenSelectionsTextures[] =
 	{
 		"RB205_main\data\airborne\B_ab_jetpack_eod_co.paa"
@@ -1099,7 +1099,7 @@ class RB205_B_ab_radio: RB205_B_ab_base
 	ACCESS_TRUE
 	displayname = "[205] Clone Airborne Trooper Jetpack <RTO>";
 	picture = "\RB205_main\data\ui\backpacks\icon_B_ab_radio.paa";
-	maximumload = INV_BACK_RADIO;
+	maximumload = __EVAL(INV_BACK_RADIO - INV_BACK_JETPACK_REDUCTION);
 	TFAR_RADIO
 	hiddenSelectionsTextures[] =
 	{
@@ -1111,7 +1111,7 @@ class RB205_B_ab_camo_arctic: RB205_B_ab_radio
 	ACCESS_TRUE
 	displayname = "[205] Clone Airborne Trooper Jetpack <Arctic>";
 	picture = "\RB205_main\data\ui\backpacks\icon_B_ab_radio.paa";
-	maximumload = INV_BACK_SCOUT;
+	maximumload = __EVAL(INV_BACK_SCOUT - INV_BACK_JETPACK_REDUCTION);
 	hiddenSelectionsTextures[] =
 	{
 		"RB205_main\data\airborne\B_ab_jetpack_camo_arctic_co.paa"
@@ -1122,7 +1122,7 @@ class RB205_B_ab_camo_desert: RB205_B_ab_radio
 	ACCESS_TRUE
 	displayname = "[205] Clone Airborne Trooper Jetpack <Desert>";
 	picture = "\RB205_main\data\ui\backpacks\icon_B_ab_radio.paa";
-	maximumload = INV_BACK_SCOUT;
+	maximumload = __EVAL(INV_BACK_SCOUT - INV_BACK_JETPACK_REDUCTION);
 	hiddenSelectionsTextures[] =
 	{
 		"RB205_main\data\airborne\B_ab_jetpack_camo_desert_co.paa"
@@ -1133,7 +1133,7 @@ class RB205_B_ab_camo_jungle: RB205_B_ab_radio
 	ACCESS_TRUE
 	displayname = "[205] Clone Airborne Trooper Jetpack <Jungle>";
 	picture = "\RB205_main\data\ui\backpacks\icon_B_ab_radio.paa";
-	maximumload = INV_BACK_SCOUT;
+	maximumload = __EVAL(INV_BACK_SCOUT - INV_BACK_JETPACK_REDUCTION);
 	hiddenSelectionsTextures[] =
 	{
 		"RB205_main\data\airborne\B_ab_jetpack_camo_jungle_co.paa"
@@ -1144,7 +1144,7 @@ class RB205_B_ab_camo_woodland: RB205_B_ab_radio
 	ACCESS_TRUE
 	displayname = "[205] Clone Airborne Trooper Jetpack <Woodland>";
 	picture = "\RB205_main\data\ui\backpacks\icon_B_ab_radio.paa";
-	maximumload = INV_BACK_SCOUT;
+	maximumload = __EVAL(INV_BACK_SCOUT - INV_BACK_JETPACK_REDUCTION);
 	hiddenSelectionsTextures[] =
 	{
 		"RB205_main\data\airborne\B_ab_jetpack_camo_woodland_co.paa"
@@ -1265,7 +1265,7 @@ class RB205_B_arc_jetpack: RB205_B_ab_base
 {
 	ACCESS_TRUE
 	displayname = "[205] Clone ARC Trooper Jetpack";
-	maximumload = INV_BACK_SOF;
+	maximumload = __EVAL(INV_BACK_SOF - INV_BACK_JETPACK_REDUCTION);
 	TFAR_RADIO
 	ace_logistics_wirecutter_hasWirecutter = 1;
 	ace_trenches_entrenchingTool = 1;

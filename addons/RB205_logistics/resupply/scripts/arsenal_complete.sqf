@@ -102,8 +102,8 @@ params ["_this"];
 		"RB205_H_silver","RB205_U_silver",
 		"RB205_H_akira","RB205_U_akira",
 		"RB205_H_lost","RB205_U_lost",
-		"RB205_H_lucky","RB205_U_lucky",
-		"RB205_H_pain","RB205_U_pain",
+		"RB205_H_lucky","RB205_U_lucky","RB205_V_lucky",
+		"RB205_H_pain","RB205_U_pain","RB205_V_pain",
 		"RB205_H_fire","RB205_U_fire",
 		"RB205_H_tyr","RB205_U_tyr",
 		"RB205_H_zeegers","RB205_U_zeegers",
@@ -170,18 +170,18 @@ params ["_this"];
 		"ACE_fieldDressing","ACE_packingBandage","ACE_elasticBandage","ACE_quikclot",
 		"ACE_salineIV","ACE_salineIV_250","ACE_salineIV_500",
 		"ACE_morphine","ACE_epinephrine","ACE_adenosine","ACE_painkillers",
-		"ACE_surgicalKit","ACE_personalAidKit","ACE_tourniquet","ACE_splint","ACE_suture","ACE_bodyBag","ACE_bodyBag_blue","ACE_bodyBag_white","rr_stretcher",
+		"ACE_surgicalKit","ACE_personalAidKit","ACE_tourniquet","ACE_splint","ACE_suture",
+		"ACE_bodyBag","ACE_bodyBag_blue","ACE_bodyBag_white","RB205_Stretcher_Item",
 		
 		//FOOD
 		"ACE_Canteen","ACE_Canteen_Half","ACE_Canteen_Empty","ACE_WaterBottle","ACE_WaterBottle_Half","ACE_WaterBottle_Empty",
 		"ACE_Humanitarian_Ration","ACE_MRE_BeefStew","ACE_MRE_ChickenTikkaMasala","ACE_MRE_ChickenHerbDumplings","ACE_MRE_CreamChickenSoup","ACE_MRE_CreamTomatoSoup","ACE_MRE_LambCurry","ACE_MRE_MeatballsPasta","ACE_MRE_SteakVegetables","ACE_Banana",
 
 		//EXTERNAL MODS
+		"ls_equipment_repairKit","ls_equipment_squadShield_packed",
 		"WBK_HeadLampItem_Narrow","WBK_HandFlashlight",
-		"jen_jetpacks_example_refuelItemMedium",
 		"tfd_pager1","tfd_ls1",
-		"RB205_ballisticShield_item",
-		"iedd_item_notebook",
+		"knd_vehicles_drones_reconDrone_throwable",
 
 		//OTHER
 		"ItemMap",
@@ -191,14 +191,14 @@ params ["_this"];
 		"ItemWatch","ACE_Altimeter","ChemicalDetector_01_watch_F",
 
 		"ACE_EarPlugs","ACE_EntrenchingTool","ACE_Fortify","ACE_wirecutter","ACE_CableTie","ACE_Flashlight_XL50","ACE_Flashlight_KSF1","ACE_Flashlight_MX991","ACE_IR_Strobe_Item","ACE_Chemlight_Shield","ACE_DefusalKit","ACE_Clacker","ACE_M26_Clacker","ACE_HuntIR_monitor","ACE_MapTools","ACE_PlottingBoard","ACE_SpottingScope","ACE_Tripod","ACE_Sandbag_empty","ACE_microDAGR","ACE_UAVBattery","ACE_RangeTable_82mm",
-		"ACE_SpraypaintBlack","ACE_SpraypaintWhite","ACE_SpraypaintRed","ACE_SpraypaintGreen","ACE_SpraypaintBlue","ACE_SpraypaintYellow",
+		"ACE_SpraypaintBlack","ACE_SpraypaintWhite","ACE_SpraypaintRed","ACE_SpraypaintGreen","ACE_SpraypaintBlue","ACE_SpraypaintYellow","ACE_SpraypaintMagenta","ACE_SpraypaintCyan",
 		"ace_marker_flags_white","ace_marker_flags_black","ace_marker_flags_red","ace_marker_flags_green","ace_marker_flags_blue","ace_marker_flags_yellow","ace_marker_flags_orange","ace_marker_flags_purple",
 		"ACE_rope3","ACE_rope6","ACE_rope12","ACE_rope15","ACE_rope18","ACE_rope27","ACE_rope36",
 		
 		"JLTS_repairkit_weapon_mini","JLTS_repairkit_weapon","JLTS_riot_shield_item","JLTS_MSE6_manual","JLTS_MSE6_toolkit","JLTS_droidCaller","JLTS_scanner_police",
 		"JLTS_ids_gar_army","JLTS_ids_gar_medical","JLTS_ids_gar_navy","RB205_keycard_prison",
 
-		"RB205_prowler_item","ls_equipment_squadShield_packed",
+		"RB205_ballisticShield_item","RB205_prowler_item",
 
 		"MineDetector","ToolKit","Laserbatteries"
 	]

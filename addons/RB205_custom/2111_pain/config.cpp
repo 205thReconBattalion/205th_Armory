@@ -11,7 +11,8 @@ class cfgPatches
         weapons[] =
         {
             "RB205_H_pain",
-            "RB205_U_pain"
+            "RB205_U_pain",
+            "RB205_V_pain"
         };
         units[] =
         {
@@ -24,14 +25,14 @@ class cfgPatches
 
 class cfgWeapons
 {
-    class RB205_H_trooper;
-    class RB205_H_pain: RB205_H_trooper
+    class RB205_H_plt_trooper;
+    class RB205_H_pain: RB205_H_plt_trooper
     {
         displayName = "[205] Clone Trooper Helmet [2111]";
         hiddenSelectionsTextures[] =
         {
             "RB205_custom\2111_pain\data\H_pain.paa",
-            "RB205_main\data\default\visor_p2_co.paa"
+            "RB205_main\data\pilot\visor_plt_co.paa"
         };
     };
     
@@ -48,14 +49,25 @@ class cfgWeapons
             uniformClass = RB205_clone_pain;	 
         };
     };
+
+    class RB205_V_cs;
+    class RB205_V_pain: RB205_V_cs
+    {
+        displayName = "[205] Clone Trooper Vest [2111]";
+        hiddenSelectionsTextures[] =
+        {
+            "RB205_custom\2111_pain\data\V_pain.paa",
+            ""
+        };
+    };
 };
 
 class cfgVehicles
 {
-    class RB205_clone_trooper;
-    class RB205_clone_pain: RB205_clone_trooper
+    class RB205_clone_plt_sergeant;
+    class RB205_clone_pain: RB205_clone_plt_sergeant
     {   
-        displayName = "CT-2111 Pain";
+        displayName = "CS-2111 Pain";
         uniformClass = "RB205_U_pain";
         editorSubCategory = "RB205_lore";
         hiddenSelectionsTextures[] = 
@@ -64,6 +76,6 @@ class cfgVehicles
             "RB205_custom\2111_pain\data\U_pain_lower.paa",
             "RB205_main\data\default\U_undersuit_co.paa"
         };
-        LINKED_ITEMS("RB205_H_pain","RB205_V_ct","RB205_NV_chip")
+        LINKED_ITEMS("RB205_H_pain","RB205_V_pain","RB205_NV_chip")
     }; 
 };

@@ -101,6 +101,11 @@ class TransportItems \
         name = "ACE_salineIV_250"; \
         count = 10; \
     }; \
+    class _transport_RB205_Stretcher_Item \
+    { \
+        name = "RB205_Stretcher_Item"; \
+        count = 5; \
+    }; \
 }; \
 class TransportWeapons \
 { \
