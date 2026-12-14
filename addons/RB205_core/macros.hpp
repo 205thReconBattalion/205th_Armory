@@ -48,6 +48,8 @@
 #define INV_BACK_SCOUT	200
 #define INV_BACK_SOF	300
 
+#define INV_BACK_JETPACK_REDUCTION	50
+
 
 /* INVENOTRY MACROS */
 #define WEAP_XX(a,b) 	class _xx_##a { weapon = a; count = b; }
