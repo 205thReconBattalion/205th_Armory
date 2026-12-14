@@ -24,14 +24,14 @@ class cfgPatches
 
 class cfgWeapons
 {
-    class RB205_H_trooper;
-    class RB205_H_scout : RB205_H_trooper
+    class RB205_H_ab_trooper;
+    class RB205_H_scout : RB205_H_ab_trooper
     {
         displayName = "[205] Clone Trooper Helmet [2574]";
         hiddenSelectionsTextures[] =
         {
             "RB205_custom\2574_scout\data\H_scout.paa",
-            "RB205_main\data\default\visor_p2_co.paa"
+		    "RB205_main\data\airborne\visor_ab_co.paa"
         };
     };
 
@@ -52,8 +52,8 @@ class cfgWeapons
 
 class cfgVehicles
 {
-    class RB205_clone_trooper;
-    class RB205_clone_scout: RB205_clone_trooper
+    class RB205_clone_ab_trooper;
+    class RB205_clone_scout: RB205_clone_ab_trooper
     {
         displayName = "CT-2574 Scout";
         uniformClass = "RB205_U_scout";
@@ -64,6 +64,6 @@ class cfgVehicles
             "RB205_custom\2574_scout\data\U_scout_lower.paa",
             "RB205_main\data\default\U_undersuit_co.paa"
         };
-        LINKED_ITEMS("RB205_H_scout", "RB205_V_ct", "RB205_NV_chip")
+        LINKED_ITEMS("RB205_H_scout", "RB205_V_ab_ct", "RB205_NV_chip")
     };
 };
